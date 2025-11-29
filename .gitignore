@@ -1,0 +1,13 @@
+# Ignore VS Code history folder
+.history/
+
+# Ignore compiled files and artifacts
+*.o
+*.hi
+
+# Ignore zip archives and documents
+*.zip
+*.pdf
+
+# Ignore other temporary files
+helper.txt
